@@ -1,27 +1,12 @@
-import { useState } from 'react'
-import './App.css'
+import { useState } from "react"; 
+import "./App.css";
+import ClientList from './components/ClientList';
+
 
 function App() {
-  const [clients, setClients] = useState([
-    { id: 1, name: "Juan" },
-    { id: 2, name: "María" },
-    { id: 3, name: "Carlos" },
-  ]);
-
   return (
-    <>
-      <div>
-        <h1>Clientes</h1>
-         <ul>
-          {clients.map((client)=>{
-            return <li key={client.id}>{client.name}</li>;
-            })}
-
-         </ul>
-      </div>
-    
-    </>
-  )
+        <ClientList />
+  );
 }
 
-export default App
+export default App;
